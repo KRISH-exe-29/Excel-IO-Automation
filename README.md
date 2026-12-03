@@ -1,12 +1,12 @@
-# ⚙️ Bühler Automation Script
+# ⚙️ Excel I/O Automation Script
 
-Turns a Bühler electrical equipment list in Excel into feeder types, total load and PLC I/O card counts in one run, instead of working them out by hand. Built during an internship at Bühler Group.
+Turns an electrical equipment list in Excel into feeder types, total load and PLC I/O card counts in one run, instead of working them out by hand. Built during an internship at an industrial automation firm.
 
 [![Live App](https://img.shields.io/badge/🚀%20Live%20App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://bulhergroupofcompany.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 
-> A newer browser version, with junction-box mapping and validation, lives at **[buhler-automation-app-](https://github.com/KRISH-exe-29/buhler-automation-app-)** ([live demo](https://buhler-feeder-planner.vercel.app)).
+> A newer browser version, with junction-box mapping and validation, lives at **[mcc-io-planner](https://github.com/KRISH-exe-29/mcc-io-planner)** ([live demo](https://buhler-feeder-planner.vercel.app)).
 
 - Works out the feeder type and designation for every piece of equipment.
 - Counts 8 DI, AO and changeover cards, including spare I/O.
@@ -17,7 +17,7 @@ Turns a Bühler electrical equipment list in Excel into feeder types, total load
 ## Quick start
 
 ```bash
-git clone https://github.com/KRISH-exe-29/BUHLER-Automation.git && cd BUHLER-Automation
+git clone https://github.com/KRISH-exe-29/Excel-IO-Automation.git && cd Excel-IO-Automation
 pip install -r buhler_automation_script/requirements.txt
 python buhler_automation_script/automation_gui.py
 ```
@@ -48,7 +48,7 @@ The input Excel file must contain **3 sheets**:
 ## 🗂️ Project structure
 
 ```
-BUHLER-Automation/
+Excel-IO-Automation/
 ├── buhler_automation_script/
 │   ├── automation_gui.py          # Main GUI application
 │   ├── Prepared_Input_File.xlsx   # Sample input file
@@ -81,4 +81,4 @@ The compiled `.exe` will be in the `dist/` folder, and it runs without Python in
 
 ## 👤 Author
 
-**Krishna Raju S**, intern at Bühler Group. For help or questions, open a GitHub issue.
+**Krishna Raju S**, intern at an industrial automation firm. For help or questions, open a GitHub issue.

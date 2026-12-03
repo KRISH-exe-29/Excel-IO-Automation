@@ -1,4 +1,4 @@
-📄 README.txt — Bühler Automation Script
+📄 README.txt — Excel I/O Automation Script
 
 📁 Folder: buhler_automation_script
 👤 Author: Krishna Raju
